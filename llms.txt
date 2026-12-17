@@ -1,0 +1,11 @@
+# La Confidence
+> Marque fictive (projet étudiant) de confitures artisanales : litchi, mirabelle, groseille. Pots de 250 g, lot et jour de cuisson indiqués.
+
+## Produits
+- [Confiture de litchi](confiture-litchi.html) : 62 g de fruits pour 100 g, La Réunion, 7,90 €
+- [Confiture de mirabelle](confiture-mirabelle.html) : 65 g de fruits pour 100 g, Lorraine, 6,90 €
+- [Confiture de groseille](confiture-groseille.html) : 58 g de fruits pour 100 g, Val de Loire, 6,50 €
+
+## Aide au choix
+- [Confiture moins sucrée : comment lire un pot](guide-confiture-moins-sucree.html)
+- [Coffret à offrir](coffret.html) : 2 à 4 pots, message, envoi direct

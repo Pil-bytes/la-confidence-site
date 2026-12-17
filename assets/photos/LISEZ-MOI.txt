@@ -1,0 +1,5 @@
+Déposez ici vos photos, avec exactement ces noms :
+  litchi.jpg    mirabelle.jpg    groseille.jpg
+(.png ou .webp acceptés). Format portrait conseillé, environ 1100 x 1400 px, pot centré.
+Puis, depuis le dossier site : python _source/build.py
+Le dessin de chaque pot est alors remplacé par la photo (sauf dans l'animation de cuisson).

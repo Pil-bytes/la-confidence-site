@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Votre commande | La Confidence</title>
+<meta name="description" content="Récapitulatif et suivi de commande (démonstration).">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#3a0f2e">
+<link rel="icon" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script>document.documentElement.classList.add('js')</script>
+
+</head>
+<body class="">
+<a class="skip" href="#contenu">Aller au contenu</a>
+<div class="thermo" aria-hidden="true"><span class="thermo-val">20°</span><i><b></b></i><span class="thermo-lib">cuisson</span></div>
+<p class="bandeau">Site fictif, projet étudiant : rien n'est vendu, aucun paiement n'est demandé.</p>
+<header class="nav"><div class="wrap nav-row">
+<a class="brand" href="index.html" aria-label="La Confidence, accueil"><svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4C36 4 45 12 45 23S36 42 24 42c-3 0-6-.5-8.500-1.500L5 45l3.500-9.500C5 32 3 28 3 23C3 12 12 4 24 4Z" fill="#e2305b"/><path d="M24 11c5 6.500 9 10.500 9 15.500a9 9 0 0 1-18 0C15 21.500 19 17.500 24 11Z" fill="#fff8ee"/></svg><span><b>La Confi<em>dence</em></b><small>confitures à se chuchoter</small></span></a>
+<nav class="nav-links" aria-label="Sections"><a href="boutique.html">Les confitures</a><a href="coffret.html">Coffrets</a><a href="guide-confiture-moins-sucree.html">Le guide</a><a href="mon-placard.html">Mon placard</a></nav>
+<div class="panier-wrap"><button class="panier-btn" type="button" data-ouvrir-panier aria-haspopup="dialog">Panier <span data-compte>0</span></button><div class="mini" data-mini aria-hidden="true"></div></div>
+</div></header>
+
+<main id="contenu"><section class="entete"><div class="wrap etroit"><p class="sur">Commande</p><h1>Presque <em>dans le placard</em></h1></div></section>
+<section class="bloc serre"><div class="wrap etroit">
+<div data-etape="recap"><ul class="recap" data-recap></ul><p class="total"><span>Total, livraison comprise</span><b data-total-cmd></b></p>
+<fieldset class="modes"><legend>Comment la recevoir ?</legend><label><input type="radio" name="mode" value="relais" checked> Point relais</label><label><input type="radio" name="mode" value="atelier"> Retrait à l'atelier (gratuit)</label></fieldset>
+<p data-date></p><button class="btn btn-plein" type="button" data-valider>Simuler la commande</button><p class="petit">Démonstration : aucune coordonnée ni carte bancaire n'est demandée.</p></div>
+<div data-etape="merci" hidden><p class="main gros">Merci, c'est entre nous.</p><h2>Et maintenant ?</h2>
+<ol class="suivi"><li class="fait">Commande reçue (simulation)</li><li>Préparation à l'atelier</li><li>En route</li><li>Dans votre placard</li></ol>
+<div class="apres"><div><h3>Conserver</h3><p>Fermé, à l'abri de la lumière. Ouvert, au frais et dans le mois.</p></div><div><h3>Cuisiner</h3><p><a href="confiture-mirabelle.html">La tarte express mirabelle-amande</a></p></div><div><h3>Rendre le pot</h3><p>Rapportez 6 pots vides à l'atelier, le 7e est offert (fictif).</p></div><div><h3>Donner votre avis</h3><p><a href="mon-placard.html#avis">Laisser un avis</a> (un e-mail partirait dix jours après la livraison).</p></div></div>
+<p class="actions"><a class="btn btn-plein" href="mon-placard.html">Ouvrir mon placard</a><button class="btn" type="button" data-recommander>Reprendre la même commande</button></p></div></div></section></main>
+<footer class="pied"><div class="wrap">
+<p class="pied-grand" aria-hidden="true">Ça reste<br><em>entre nous.</em></p>
+<div class="pied-cols">
+<div><h2>Les confitures</h2><a href="confiture-litchi.html">Confiture de litchi</a><a href="confiture-mirabelle.html">Confiture de mirabelle</a><a href="confiture-groseille.html">Confiture de groseille</a><a href="coffret.html">Coffrets à offrir</a></div>
+<div><h2>Comprendre</h2><a href="guide-confiture-moins-sucree.html">Confiture moins sucrée : le guide</a><a href="boutique.html#questions">Livraison et questions</a></div>
+<div><h2>Des nouvelles, en douce</h2><form class="lettre" data-lettre><label for="mail-com">Être prévenu au retour d'un fruit</label><div><input id="mail-com" type="email" required placeholder="votre@adresse.fr" autocomplete="off"><button>Oui</button></div><p data-ok hidden>C'est noté (démonstration : rien n'est envoyé).</p></form></div>
+</div>
+<p class="mentions">Marque, producteurs, avis, lots, prix et dates sont inventés pour un projet de référencement (R306).</p>
+</div></footer>
+<aside class="tiroir" id="panier" aria-label="Votre panier" hidden><div class="tiroir-fond" data-fermer></div>
+<div class="tiroir-boite" role="dialog" aria-modal="true" aria-labelledby="t-panier"><div class="tiroir-tete"><h2 id="t-panier">Votre panier</h2><button type="button" data-fermer aria-label="Fermer">×</button></div>
+<div class="franco"><p data-franco-texte></p><i><b data-franco-barre></b></i></div><ul data-lignes></ul>
+<div class="tiroir-bas"><p class="total"><span>Total</span><b data-total>0,00 €</b></p><p class="petit" data-livraison></p><a class="btn btn-plein" href="commande.html" data-commander>Passer commande</a></div></div></aside>
+<div class="toast" role="status" aria-live="polite"></div>
+<script src="assets/app.js"></script>
+<script src="assets/tartine.js"></script>
+</body></html>
